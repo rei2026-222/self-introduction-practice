@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自己紹介₋玲</title>
+</head>
+<body>
+  <h2>好きな風景</h2>
+  <img src="landscape.jpg" alt="好きな風景"
+  width="400">
+   
+  <h2>お問い合わせ</h2>
+
+<form action="/submit" method="POST">
+
+  <p>
+    <label for="name">お名前:</label>
+    <input type="text" id="name" name="name"
+required>
+  </p>
+
+  <p>
+    <label> for="type">お問い合わせ種別:</label>
+    <select id="type" name="type">
+      <option>一般的なお問い合わせ</option>
+      <option>ご意見・ご要望</option>
+    </select>  
+  </p>
+
+  <p>
+    <label for="message">お問い合わせ内容:</label>
+    <textarea id="message" name="message"
+required></textarea>  
+  </p>
+
+  <button type="submit">送信</button>
+
+</form>
